@@ -1,0 +1,52 @@
+# Compiled Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+hdd_scheduler
+*.exe
+*.out
+*.app
+
+# Build directories
+obj/
+build/
+bin/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated files
+disk_requests.txt
+*.log
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
